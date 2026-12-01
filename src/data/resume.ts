@@ -34,7 +34,7 @@ export type Hobby = {
 export const profile = {
   name: "István Kiss",
   title: "Computer Science MSc student",
-  email: "istvankiss616@gmail.com | t73n0w@inf.elte.hu",
+  emails: ["istvankiss616@gmail.com", " t73n0w@inf.elte.hu"],
   location: "Keszthely, Hungary",
   github: "https://github.com/thebuddha1",
 };
@@ -103,8 +103,8 @@ export const education: Education[] = [
 ];
 
 export const skills: SkillGroup[] = [
-  { label: "Core technologies", items: ["C# / .NET", "ASP.NET Identity", "Entity Framework", "SignalR"] },
-  { label: "Proficient", items: ["Java", "PHP / Laravel", "MySQL", "MSSQL", "JavaScript", "HTML", "CSS"] },
+  { label: "Core technologies", items: ["C# / .NET", "Java"] },
+  { label: "Proficient", items: ["Java", "PHP / Laravel", "MySQL", "MSSQL", "JavaScript/TypeScript", "HTML", "CSS"] },
   { label: "Basic", items: ["C++", "Python", "Haskell", "Agda", "Coq"] },
   {
     label: "Architecture & design",
